@@ -243,6 +243,15 @@ I want my next projects to feel **simpler than they are**.`, 'reading');
   await page.close();
 }
 
+// ── This portfolio (live on GitHub Pages) ──────────────────────────────────
+{
+  const page = await context.newPage();
+  await page.goto('https://mmatinmobini.github.io/', { waitUntil: 'networkidle', timeout: 60000 });
+  await settle(page, 1600);
+  await shot(page, 'portfolio');
+  await page.close();
+}
+
 await browser.close();
 
 // ── Optimise: PNG → WebP ───────────────────────────────────────────────────
@@ -251,7 +260,7 @@ const names = [
   'nobat', 'nobat-booking',
   'invoiceflow', 'invoiceflow-invoices',
   'noteflow', 'noteflow-dashboard',
-  'shoply', 'weather', 'rr-shop',
+  'shoply', 'weather', 'rr-shop', 'portfolio',
 ];
 for (const name of names) {
   const src = path.join(RAW_DIR, `${name}.png`);

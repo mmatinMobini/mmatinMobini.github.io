@@ -1,17 +1,36 @@
 {
-  "generatedAt": "2026-12-17T07:05:43.187Z",
+  "generatedAt": "2026-12-17T08:09:53.464Z",
   "profile": {
     "login": "mmatinMobini",
     "name": "matin Mobini ",
     "avatar_url": "https://avatars.githubusercontent.com/u/184765419?v=4",
     "bio": "من متین هستم دانشجوی رشته کامپیوتر و علاقه مند به طراحی وب سایت و یادگیری برای من پایانی ندارد و همواره در حال یادگیری هستم",
     "html_url": "https://github.com/mmatinMobini",
-    "public_repos": 7,
+    "public_repos": 8,
     "followers": 1,
     "following": 0,
     "created_at": "2024-10-12T16:04:19Z"
   },
   "repos": [
+    {
+      "id": 1500346728,
+      "name": "mmatinMobini.github.io",
+      "full_name": "mmatinMobini/mmatinMobini.github.io",
+      "description": "Personal portfolio of Matin Mobini - live GitHub sync, real project case files, hosted on GitHub Pages",
+      "html_url": "https://github.com/mmatinMobini/mmatinMobini.github.io",
+      "homepage": "https://mmatinmobini.github.io/",
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-17T08:02:13Z",
+      "updated_at": "2026-12-17T08:02:16Z",
+      "created_at": "2026-12-17T08:01:29Z",
+      "default_branch": "main",
+      "has_pages": true
+    },
     {
       "id": 1489491795,
       "name": "finora",
@@ -102,7 +121,7 @@
       "full_name": "mmatinMobini/InvoiceFlow",
       "description": "InvoiceFlow — A modern, backend-free invoice management SaaS frontend built with React 18, TypeScript, and Vite. Features complete invoice CRUD with live tax/discount calculations, professional PDF generation (jsPDF), client & payment tracking, interactive analytics dashboards, and a polished shadcn/ui + Tailwind design system. All data persists in",
       "html_url": "https://github.com/mmatinMobini/InvoiceFlow",
-      "homepage": "",
+      "homepage": "https://mmatinmobini.github.io/InvoiceFlow/",
       "language": "TypeScript",
       "stargazers_count": 1,
       "forks_count": 0,
@@ -118,7 +137,7 @@
       "fork": false,
       "archived": false,
       "pushed_at": "2026-12-02T18:06:18Z",
-      "updated_at": "2026-11-28T18:59:06Z",
+      "updated_at": "2026-12-17T08:07:10Z",
       "created_at": "2026-11-28T18:29:22Z",
       "default_branch": "main",
       "has_pages": true

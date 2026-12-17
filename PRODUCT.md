@@ -49,9 +49,9 @@ Live-synced to GitHub and honest about it. Counts, languages, stars, push dates 
 
 ## Evidence on Hand
 
-- Live GitHub profile and seven public repositories (`mmatinMobini`) with descriptions, topics, languages, stars and dates.
-- Verified live demos: Finora (`mmatinmobini.github.io/finora/`), Nobat (`mmatinmobini.github.io/appointment-system/`), InvoiceFlow (`mmatinmobini.github.io/InvoiceFlow/`), NoteFlow (`mmatinmobini.github.io/noteflow/`).
-- Real screenshots for all seven projects in `public/previews/`; raw captures in `.impeccable/reference/final/`.
+- Live GitHub profile and eight public repositories (`mmatinMobini`) with descriptions, topics, languages, stars and dates — seven project repositories plus the site's own `mmatinMobini.github.io` repository.
+- Verified live demos: Finora (`mmatinmobini.github.io/finora/`), Nobat (`mmatinmobini.github.io/appointment-system/`), InvoiceFlow (`mmatinmobini.github.io/InvoiceFlow/`), NoteFlow (`mmatinmobini.github.io/noteflow/`), and the portfolio itself at `mmatinmobini.github.io`.
+- Real screenshots for all eight listed projects in `public/previews/`; raw captures in `.impeccable/reference/final/`.
 - Avatar in `public/avatar.webp`, derived from Matin's GitHub avatar.
 - **Absences to respect:** no testimonials, no client logos, no employment history, no blog, no contact form, and no public demo for the three practice projects. Do not fabricate them.
 

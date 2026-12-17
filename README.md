@@ -85,5 +85,6 @@ The site is hosted on **GitHub Pages** from the [`mmatinMobini/mmatinMobini.gith
 - The contact address in `src/data/site.ts` (`mmatinmobini84@gmail.com`) comes from local git configuration; update it there if a different public address is preferred.
 - Finora, Nobat and InvoiceFlow have no `homepage` field on GitHub, so their verified live URLs are stored as curated `liveUrl` values. NoteFlow's demo URL and every repository link still come from GitHub.
 - Shoply, Weather and Matinbuti are practice builds with no public demo; they are labelled **Source only** rather than presented as live products.
+- The site's own repository (`mmatinMobini.github.io`) is curated as the **Portfolio** case file at `#/work/portfolio`, so the complete public repository list stays visible.
 - Case-file screenshots contain clearly synthetic demo data (Finora is seeded locally, NoteFlow notes were written for the preview, Weather shows real Open-Meteo data for Tehran, Shoply and Matinbuti were captured from local builds).
 - See [`PRODUCT.md`](PRODUCT.md) for product truth and [`DESIGN.md`](DESIGN.md) for the design system.

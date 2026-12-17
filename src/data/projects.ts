@@ -277,4 +277,33 @@ export const CURATED_PROJECTS: CuratedProject[] = [
     screensNote:
       'Captured from a local build with json-server. Matinbuti is an early practice project and has no public live demo.',
   },
+  {
+    repoName: 'mmatinMobini.github.io',
+    slug: 'portfolio',
+    displayName: 'Portfolio',
+    category: 'Personal site',
+    year: 2026,
+    tagline: 'The site you are reading, synced live to GitHub.',
+    summary:
+      'A personal portfolio that pulls its project list straight from the GitHub API on every visit. Curated case files sit on top of live repository data, and a bundled snapshot keeps the page useful and honest when GitHub cannot be reached.',
+    features: [
+      'Live GitHub sync through SWR: profile, repositories, stars, languages and push dates refresh on every visit.',
+      'Graceful fallback to a saved snapshot, with a visible status pill and a retry action when GitHub is unreachable.',
+      'In-site case files with real screenshots and hash routing, so the build runs from any static host without rewrite rules.',
+      'Hand-written CSS design system with self-hosted fonts, reduced-motion support and WCAG 2.2 AA-minded contrast and focus states.',
+      'Any new public repository is listed automatically, newest push first, even before it has a curated story.',
+    ],
+    stack: ['React 19', 'TypeScript', 'Vite', 'SWR', 'CSS custom properties', 'GitHub API'],
+    role: 'Design & development',
+    tint: '#dfe3ff',
+    accent: '#1c33ee',
+    frameUrl: 'mmatinmobini.github.io',
+    liveUrl: 'https://mmatinmobini.github.io/',
+    preview: {
+      src: 'previews/portfolio.webp',
+      alt: 'The Matin Mobini portfolio home page with its cobalt hero, MATIN MOBINI lockup and three tilted project screenshots',
+    },
+    gallery: [],
+    screensNote: 'Captured from the live site.',
+  },
 ];

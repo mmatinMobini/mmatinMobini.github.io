@@ -50,7 +50,7 @@ async function imagesLoaded(page, selector) {
   await page.locator('#work').scrollIntoViewIfNeeded();
   await page.waitForTimeout(500);
   const rows = page.locator('.work-row');
-  check('7 project rows from live GitHub', (await rows.count()) === 7, `count=${await rows.count()}`);
+  check('8 project rows from live GitHub', (await rows.count()) === 8, `count=${await rows.count()}`);
   await rows.nth(2).hover();
   await page.waitForTimeout(450);
   const panelTitle = await page.locator('.preview-panel__title').innerText();
@@ -70,7 +70,7 @@ async function imagesLoaded(page, selector) {
   // Filters
   await page.getByRole('button', { name: /Live demos/ }).click();
   await page.waitForTimeout(250);
-  check('Live demos filter shows 4', (await rows.count()) === 4, `count=${await rows.count()}`);
+  check('Live demos filter shows 5', (await rows.count()) === 5, `count=${await rows.count()}`);
   check('Live demos pressed', (await page.getByRole('button', { name: /Live demos/ }).getAttribute('aria-pressed')) === 'true');
   check('panel stays valid after filter', (await page.locator('.preview-panel__title').innerText()).length > 0);
   await page.getByRole('button', { name: /Source only/ }).click();
@@ -81,7 +81,7 @@ async function imagesLoaded(page, selector) {
   check('source-only panel hides live demo button', !/Live demo/.test(sourcePanelLinks), sourcePanelLinks.replace(/\n/g, ' | '));
   await page.getByRole('button', { name: /^All/ }).click();
   await page.waitForTimeout(250);
-  check('All filter restores 7', (await rows.count()) === 7);
+  check('All filter restores 8', (await rows.count()) === 8);
 
   // Open case file from row click
   await rows.nth(4).click();
@@ -189,13 +189,13 @@ async function imagesLoaded(page, selector) {
   check('mobile work section lands below sticky header', workTop >= 50 && workTop <= 95, `top=${workTop}`);
 
   const cards = page.locator('.project-card');
-  check('7 mobile project cards', (await cards.count()) === 7, `count=${await cards.count()}`);
+  check('8 mobile project cards', (await cards.count()) === 8, `count=${await cards.count()}`);
   await cards.nth(0).scrollIntoViewIfNeeded();
   await page.waitForTimeout(700);
   await cards.nth(1).scrollIntoViewIfNeeded();
   await page.waitForTimeout(900);
   const cardImgs = await imagesLoaded(page, '.project-card__art img');
-  check('mobile card images load', cardImgs.total === 7 && cardImgs.loaded >= 2, JSON.stringify(cardImgs));
+  check('mobile card images load', cardImgs.total === 8 && cardImgs.loaded >= 2, JSON.stringify(cardImgs));
   await page.screenshot({ path: `${OUT}/mobile-work-cards.png` });
 
   await page.getByRole('button', { name: /Source only/ }).click();
@@ -236,7 +236,7 @@ async function imagesLoaded(page, selector) {
   await page.waitForTimeout(2500);
   const pill = await page.locator('.sync-pill').innerText();
   check('offline fallback pill explains snapshot', /snapshot/i.test(pill) && /Retry/i.test(pill), pill.replace(/\n/g, ' | '));
-  check('offline fallback still lists 7 rows', (await page.locator('.work-row').count()) === 7);
+  check('offline fallback still lists 8 rows', (await page.locator('.work-row').count()) === 8);
   const ghStatus = await page.locator('.gh-panel__status').innerText();
   check('offline fallback GitHub panel explains state', /couldn't be reached|rate limit/i.test(ghStatus) && /snapshot/i.test(ghStatus), ghStatus);
   await page.screenshot({ path: `${OUT}/desktop-offline-fallback.png` });
@@ -285,7 +285,7 @@ async function imagesLoaded(page, selector) {
     );
     await page.goto(BASE, { waitUntil: 'networkidle', timeout: 60000 });
     await page.waitForTimeout(1000);
-    check('new GitHub repo appears automatically', (await page.locator('.work-row').count()) === 8, `rows=${await page.locator('.work-row').count()}`);
+    check('new GitHub repo appears automatically', (await page.locator('.work-row').count()) === 9, `rows=${await page.locator('.work-row').count()}`);
     const lastTitle = await page.locator('.work-row__title').last().innerText();
     check('uncurated repo gets readable name', lastTitle === 'Fresh Experiment', lastTitle);
     await page.locator('.work-row').last().scrollIntoViewIfNeeded();
