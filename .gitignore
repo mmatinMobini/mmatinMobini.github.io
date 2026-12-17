@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+
+# Local QA output and raw capture working files
+.impeccable/review/
+.impeccable/reference/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
